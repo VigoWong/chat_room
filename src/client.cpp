@@ -13,6 +13,8 @@ int main(int argc, char const *argv[]) {
     user.connect_to_server();
     user.join_chatroom();
 
+    std::cout << "say hello" << std::endl;
+
     std::cout << "Please select options below: " << std::endl;
     std::cout << "\t1. register " << std::endl;
     std::cout << "\t2. log in " << std::endl;
