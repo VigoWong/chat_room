@@ -4,6 +4,8 @@
 
 #include "util.hpp"
 
+#include <iterator>
+
 namespace chatroom {
 void GlogUtil::init_glog(const std::string &workspace_name) {
     google::InitGoogleLogging(workspace_name.c_str());
